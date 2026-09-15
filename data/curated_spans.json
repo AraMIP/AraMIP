@@ -1,0 +1,3216 @@
+
+    {
+        "sentence_id":"A_0",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":25,
+        "max_end":57,
+        "texts":[
+            "فتفجر ينبوع النور المسمى بالنهار",
+            "فتفجر ينبوع النور المسمى بالنهار",
+            "ينبوع النور"
+        ],
+        "conventionality_values":[
+            1,
+            5,
+            4
+        ],
+        "mean_conventionality":3.3333333333
+    }
+
+    {
+        "sentence_id":"A_0",
+        "label":"tashbih",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":68,
+        "texts":[
+            "فكما تبزغ الشمس بأضوائها فتفجر ينبوع",
+            "فكما تبزغ الشمس بأضوائها فتفجر ينبوع النور المسمى بالنهار يبعث النبي"
+        ],
+        "conventionality_values":[
+            3,
+            4
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"A_0",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":3,
+        "min_begin":69,
+        "max_end":131,
+        "texts":[
+            "فيظهر في الإنسانية ينبوع",
+            "فيظهر في الإنسانية ينبوع الضوء المسمى بالعقيدة والإيمان والدين",
+            "ينبوع الضوء"
+        ],
+        "conventionality_values":[
+            3,
+            1,
+            4
+        ],
+        "mean_conventionality":2.6666666667
+    }
+
+    {
+        "sentence_id":"A_1",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":27,
+        "max_end":49,
+        "texts":[
+            "انساب صوت",
+            "انساب صوت قائد الطائرة"
+        ],
+        "conventionality_values":[
+            3,
+            2
+        ],
+        "mean_conventionality":2.5
+    }
+
+    {
+        "sentence_id":"A_1",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":33,
+        "max_end":80,
+        "texts":[
+            "صوت قائد الطائرة يبشرنا بتجاوز المطبات الهوائية",
+            "المطبات الهوائية"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"A_14",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":38,
+        "max_end":93,
+        "texts":[
+            "لتوعية السكان بطرق القضاء على البعوضة المسببة لمرض زيكا",
+            "القضاء على البعوضة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"A_19",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":48,
+        "max_end":95,
+        "texts":[
+            "أن تشهد الدورة المقبلة منافسة كبيرة بين الشعراء",
+            "تشهد الدورة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"A_28",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":55,
+        "max_end":76,
+        "texts":[
+            "بسبب الغموض الذي يلفه",
+            "بسبب الغموض الذي يلفه",
+            "بسبب الغموض الذي يلفه"
+        ],
+        "conventionality_values":[
+            4,
+            3,
+            4
+        ],
+        "mean_conventionality":3.6666666667
+    }
+
+    {
+        "sentence_id":"A_37",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":22,
+        "max_end":33,
+        "texts":[
+            "وعصر النهضة",
+            "وعصر النهضة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"A_39",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":9,
+        "max_end":100,
+        "texts":[
+            "الطرفيات أعضاء في مجموعة محددة ومميزة بعنوان خاص , من فضاء عناوين بروتوكول التشبيك المستعمل",
+            "فضاء عناوين بروتوكول التشبيك المستعمل",
+            "عناوين بروتوكول التشبيك المستعمل"
+        ],
+        "conventionality_values":[
+            2,
+            2,
+            3
+        ],
+        "mean_conventionality":2.3333333333
+    }
+
+    {
+        "sentence_id":"A_39",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":46,
+        "texts":[
+            "تكون هذه الطرفيات أعضاء في مجموعة محددة ومميزة",
+            "مجموعة محددة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"A_4",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":3,
+        "max_end":32,
+        "texts":[
+            "احملوا نيري عليكم",
+            "احملوا نيري عليكم وتعلموا مني"
+        ],
+        "conventionality_values":[
+            1,
+            2
+        ],
+        "mean_conventionality":1.5
+    }
+
+    {
+        "sentence_id":"A_4",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":35,
+        "max_end":58,
+        "texts":[
+            "لأني وديع ومتواضع القلب",
+            "ومتواضع القلب"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"A_41",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":0,
+        "max_end":68,
+        "texts":[
+            "يكون معرف الشبكة مشتركا بين جميع العناوين",
+            "يكون معرف الشبكة مشتركا بين جميع العناوين التي تنتمي إلى الفضاء نفسه",
+            "معرف الشبكة"
+        ],
+        "conventionality_values":[
+            5,
+            4,
+            5
+        ],
+        "mean_conventionality":4.6666666667
+    }
+
+    {
+        "sentence_id":"B_10",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":81,
+        "max_end":98,
+        "texts":[
+            "والمنازع",
+            "والمنازع المتفننة",
+            "والمنازع المتفننة"
+        ],
+        "conventionality_values":[
+            3,
+            2,
+            2
+        ],
+        "mean_conventionality":2.3333333333
+    }
+
+    {
+        "sentence_id":"B_10",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":3,
+        "min_begin":32,
+        "max_end":64,
+        "texts":[
+            "البدن المظلم",
+            "البدن المظلم ذو الأعضاء المنقسمة",
+            "المظلم"
+        ],
+        "conventionality_values":[
+            4,
+            3,
+            3
+        ],
+        "mean_conventionality":3.3333333333
+    }
+
+    {
+        "sentence_id":"B_13",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":42,
+        "max_end":56,
+        "texts":[
+            "انخفض سوق مسقط",
+            "مسقط"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"B_15",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":62,
+        "max_end":79,
+        "texts":[
+            "المقابلات المعمقة",
+            "المقابلات المعمقة"
+        ],
+        "conventionality_values":[
+            0,
+            4
+        ],
+        "mean_conventionality":2.0
+    }
+
+    {
+        "sentence_id":"B_18",
+        "label":"kinaya",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":11,
+        "max_end":24,
+        "texts":[
+            "المسجد الأقصى",
+            "المسجد الأقصى",
+            "الأقصى"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"B_19",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":12,
+        "max_end":21,
+        "texts":[
+            "عبر حسابه",
+            "حسابه"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"B_20",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":0,
+        "max_end":18,
+        "texts":[
+            "لو سرقت منا الأيام",
+            "سرقت",
+            "سرقت منا الأيام"
+        ],
+        "conventionality_values":[
+            3,
+            4,
+            4
+        ],
+        "mean_conventionality":3.6666666667
+    }
+
+    {
+        "sentence_id":"B_20",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":6,
+        "min_begin":19,
+        "max_end":34,
+        "texts":[
+            "قلبا",
+            "قلبا معطاء",
+            "قلبا معطاء بسام",
+            "قلبا معطاء بسام",
+            "معطاء",
+            "بسام"
+        ],
+        "conventionality_values":[
+            4,
+            3,
+            3,
+            3,
+            4,
+            4
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"B_20",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":3,
+        "min_begin":35,
+        "max_end":51,
+        "texts":[
+            "لن نستسلم للآلام",
+            "نستسلم",
+            "للآلام"
+        ],
+        "conventionality_values":[
+            2,
+            4,
+            4
+        ],
+        "mean_conventionality":3.3333333333
+    }
+
+    {
+        "sentence_id":"B_21",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":3,
+        "min_begin":28,
+        "max_end":48,
+        "texts":[
+            "الشمال",
+            "الشمال الذي لا رائحة",
+            "رائحة"
+        ],
+        "conventionality_values":[
+            1,
+            2,
+            1
+        ],
+        "mean_conventionality":1.3333333333
+    }
+
+    {
+        "sentence_id":"B_23",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":42,
+        "max_end":72,
+        "texts":[
+            "ليغلق",
+            "ليغلق مؤشر سوق الإمارات",
+            "ليغلق مؤشر سوق الإمارات منخفضا"
+        ],
+        "conventionality_values":[
+            4,
+            5,
+            5
+        ],
+        "mean_conventionality":4.6666666667
+    }
+
+    {
+        "sentence_id":"B_23",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":26,
+        "texts":[
+            "واصلت أسواق الأسهم التراجع",
+            "التراجع"
+        ],
+        "conventionality_values":[
+            5,
+            4
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"B_24",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":20,
+        "max_end":53,
+        "texts":[
+            "غطيت - تقريبا - سطح الكرة الأرضية",
+            "غطيت - تقريبا - سطح الكرة الأرضية"
+        ],
+        "conventionality_values":[
+            3,
+            4
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"B_26",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":18,
+        "max_end":32,
+        "texts":[
+            "تمثيل المسامحة",
+            "تمثيل المسامحة"
+        ],
+        "conventionality_values":[
+            3,
+            3
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"B_26",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":14,
+        "texts":[
+            "تمثيل القبولية",
+            "القبولية"
+        ],
+        "conventionality_values":[
+            3,
+            3
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"B_26",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":122,
+        "max_end":136,
+        "texts":[
+            "تمثيل المعاوقة",
+            "المعاوقة"
+        ],
+        "conventionality_values":[
+            3,
+            3
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"B_27",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":32,
+        "max_end":48,
+        "texts":[
+            "هي من فروع جوائز",
+            "فروع"
+        ],
+        "conventionality_values":[
+            4,
+            4
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"B_28",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":14,
+        "max_end":34,
+        "texts":[
+            "كان هذا المسجد قائما",
+            "كان هذا المسجد قائما"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"B_28",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":14,
+        "max_end":64,
+        "texts":[
+            "كان هذا المسجد قائما بين الجمرتين الأولى والوسطى .",
+            "قائما بين الجمرتين الأولى والوسطى"
+        ],
+        "conventionality_values":[
+            3,
+            4
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"B_30",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":24,
+        "max_end":44,
+        "texts":[
+            "تحقيق مقوم حسن النية",
+            "مقوم حسن النية"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"B_34",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":14,
+        "texts":[
+            "من هذا المنطلق",
+            "المنطلق"
+        ],
+        "conventionality_values":[
+            5,
+            4
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"B_34",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":19,
+        "max_end":61,
+        "texts":[
+            "تاريخ الدولة المعاصرة يدخل في إطار التاريخ",
+            "إطار",
+            "إطار التاريخ"
+        ],
+        "conventionality_values":[
+            5,
+            4,
+            2
+        ],
+        "mean_conventionality":3.6666666667
+    }
+
+    {
+        "sentence_id":"B_37",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":21,
+        "max_end":50,
+        "texts":[
+            "تشهدها",
+            "تشهدها أبحاث الذكاء الاصطناعي"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"B_4",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":5,
+        "min_begin":0,
+        "max_end":44,
+        "texts":[
+            "وقعت كل من الصومال و ليبيا في قبضة الاستعمار",
+            "وقعت كل من الصومال و ليبيا في قبضة الاستعمار",
+            "وقعت كل من الصومال و ليبيا في قبضة الاستعمار",
+            "قبضة",
+            "قبضة الاستعمار"
+        ],
+        "conventionality_values":[
+            3,
+            5,
+            5,
+            4,
+            3
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"B_42",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":54,
+        "max_end":67,
+        "texts":[
+            "مواجهة الأدلة",
+            "مواجهة الأدلة"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"B_46",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":61,
+        "max_end":73,
+        "texts":[
+            "مراقبة معمقة",
+            "مراقبة معمقة"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"B_47",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":5,
+        "min_begin":0,
+        "max_end":89,
+        "texts":[
+            "كل بيت من البيوت التي تعاقب عليها السكان لو ألقيت عليه طلسم الخيال , وأمرته بالكلام فتكلم",
+            "تعاقب",
+            "لو ألقيت عليه طلسم الخيال",
+            "طلسم الخيال",
+            "طلسم الخيال"
+        ],
+        "conventionality_values":[
+            1,
+            4,
+            5,
+            1,
+            5
+        ],
+        "mean_conventionality":3.2
+    }
+
+    {
+        "sentence_id":"B_48",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":3,
+        "min_begin":0,
+        "max_end":59,
+        "texts":[
+            "عندما يتعرض النسيج للضرر , وتهاجمه بعض مسببات المرض , يلتهب",
+            "النسيج",
+            "وتهاجمه"
+        ],
+        "conventionality_values":[
+            5,
+            4,
+            4
+        ],
+        "mean_conventionality":4.3333333333
+    }
+
+    {
+        "sentence_id":"B_8",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":13,
+        "max_end":32,
+        "texts":[
+            "باسم وزارة الخارجية",
+            "باسم وزارة الخارجية"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"C_0",
+        "label":"kinaya",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":5,
+        "max_end":37,
+        "texts":[
+            "الذين ابيضت وجوههم",
+            "الذين ابيضت وجوههم ففي رحمة الله",
+            "ابيضت",
+            "وجوههم"
+        ],
+        "conventionality_values":[
+            3,
+            5,
+            0,
+            4
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"C_10",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":40,
+        "max_end":65,
+        "texts":[
+            "كان الرجل مفاجأة لا تنتهي",
+            "مفاجأة"
+        ],
+        "conventionality_values":[
+            1,
+            2
+        ],
+        "mean_conventionality":1.5
+    }
+
+    {
+        "sentence_id":"C_11",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":17,
+        "max_end":37,
+        "texts":[
+            "خطوات",
+            "خطوات في تقدير الذات"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"C_13",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":52,
+        "max_end":68,
+        "texts":[
+            "وكدورة",
+            "وكدورة المحسوسات"
+        ],
+        "conventionality_values":[
+            3,
+            1
+        ],
+        "mean_conventionality":2.0
+    }
+
+    {
+        "sentence_id":"C_29",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":79,
+        "max_end":108,
+        "texts":[
+            "الخطوات",
+            "الخطوات اللازمة لإعداد المخطط"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"C_39",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":97,
+        "max_end":118,
+        "texts":[
+            "ووضع الأمور في نصابها",
+            "نصابها"
+        ],
+        "conventionality_values":[
+            4,
+            2
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"C_40",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":5,
+        "min_begin":0,
+        "max_end":78,
+        "texts":[
+            "سأمضي في أرضي باحثة عن سر الطاقة الزرقاء بشوقي وتوقي إلى من يطير معي في الفضاء",
+            "سر",
+            "الزرقاء",
+            "يطير",
+            "الفضاء"
+        ],
+        "conventionality_values":[
+            4,
+            3,
+            2,
+            2,
+            2
+        ],
+        "mean_conventionality":2.6
+    }
+
+    {
+        "sentence_id":"C_46",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":41,
+        "max_end":63,
+        "texts":[
+            "وسمع صوتا طويلا ممدودا",
+            "وسمع صوتا طويلا ممدودا",
+            "طويلا",
+            "ممدودا"
+        ],
+        "conventionality_values":[
+            1,
+            5,
+            3,
+            3
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"C_6",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":5,
+        "min_begin":51,
+        "max_end":106,
+        "texts":[
+            "فنتيجة ذلك كله عواصف في الدماغ",
+            "فنتيجة ذلك كله عواصف في الدماغ أقصى غايتها أن تنتج رأيا",
+            "عواصف",
+            "أقصى غايتها أن تنتج رأيا",
+            "تنتج رأيا"
+        ],
+        "conventionality_values":[
+            4,
+            5,
+            2,
+            4,
+            5
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"D_11",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":86,
+        "max_end":133,
+        "texts":[
+            "بينما ودع الوحدة البطولة",
+            "ودع الوحدة البطولة",
+            "ودع الوحدة البطولة بثلاث هزائم وبدون نقاط",
+            "بثلاث هزائم وبدون نقاط"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            2,
+            5
+        ],
+        "mean_conventionality":4.25
+    }
+
+    {
+        "sentence_id":"D_12",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":6,
+        "min_begin":0,
+        "max_end":64,
+        "texts":[
+            "وعندما ظهر الطريق الثالث في الفلسفة",
+            "ظهر الطريق الثالث في الفلسفة",
+            "الطريق الثالث في الفلسفة",
+            "الطريق الثالث في الفلسفة بين هذين التيارين المتعارضين",
+            "بين هذين التيارين المتعارضين",
+            "التيارين المتعارضين"
+        ],
+        "conventionality_values":[
+            2,
+            5,
+            5,
+            3,
+            5,
+            5
+        ],
+        "mean_conventionality":4.1666666667
+    }
+
+    {
+        "sentence_id":"D_12",
+        "label":"tashbih",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":77,
+        "max_end":110,
+        "texts":[
+            "الوعي الأوروبي أشبه بالفم المفتوح",
+            "الوعي الأوروبي أشبه بالفم المفتوح",
+            "أشبه بالفم المفتوح"
+        ],
+        "conventionality_values":[
+            2,
+            4,
+            1
+        ],
+        "mean_conventionality":2.3333333333
+    }
+
+    {
+        "sentence_id":"D_14",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":88,
+        "max_end":103,
+        "texts":[
+            "العضلات الناطحة",
+            "العضلات الناطحة"
+        ],
+        "conventionality_values":[
+            3,
+            4
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"D_16",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":0,
+        "max_end":13,
+        "texts":[
+            "التفكك الأسرى",
+            "التفكك الأسرى",
+            "التفكك الأسرى"
+        ],
+        "conventionality_values":[
+            4,
+            5,
+            5
+        ],
+        "mean_conventionality":4.6666666667
+    }
+
+    {
+        "sentence_id":"D_17",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":21,
+        "max_end":39,
+        "texts":[
+            "الشبكة المعلوماتية",
+            "الشبكة المعلوماتية",
+            "الشبكة المعلوماتية"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_18",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":68,
+        "max_end":106,
+        "texts":[
+            "ومستوى استخدام شبكات التواصل الاجتماعي",
+            "شبكات التواصل الاجتماعي",
+            "شبكات التواصل الاجتماعي",
+            "شبكات التواصل الاجتماعي"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_18",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":0,
+        "max_end":15,
+        "texts":[
+            "ويتناول التقرير",
+            "ويتناول التقرير",
+            "ويتناول التقرير"
+        ],
+        "conventionality_values":[
+            3,
+            5,
+            5
+        ],
+        "mean_conventionality":4.3333333333
+    }
+
+    {
+        "sentence_id":"D_21",
+        "label":"tashbih",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":0,
+        "max_end":30,
+        "texts":[
+            "يوم يكون الناس كالفراش المبثوث",
+            "الناس كالفراش",
+            "الناس كالفراش المبثوث"
+        ],
+        "conventionality_values":[
+            1,
+            2,
+            2
+        ],
+        "mean_conventionality":1.6666666667
+    }
+
+    {
+        "sentence_id":"D_22",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":3,
+        "min_begin":3,
+        "max_end":30,
+        "texts":[
+            "وإن سأله سمكة , يعطيه حية ؟",
+            "سأله سمكة",
+            "يعطيه حية"
+        ],
+        "conventionality_values":[
+            1,
+            3,
+            3
+        ],
+        "mean_conventionality":2.3333333333
+    }
+
+    {
+        "sentence_id":"D_23",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":5,
+        "min_begin":31,
+        "max_end":80,
+        "texts":[
+            "إعلاما تقليديا",
+            "إعلاما تقليديا ومترهلا",
+            "إعلاما تقليديا ومترهلا",
+            "إعلاما تقليديا ومترهلا",
+            "إعلاما تقليديا ومترهلا في وعيه وتحليلاته وتمثلاته"
+        ],
+        "conventionality_values":[
+            5,
+            1,
+            3,
+            5,
+            2
+        ],
+        "mean_conventionality":3.2
+    }
+
+    {
+        "sentence_id":"D_24",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":49,
+        "max_end":81,
+        "texts":[
+            "مركز إحياء وتنمية التراث",
+            "مركز إحياء وتنمية التراث الثقافي",
+            "إحياء وتنمية التراث الثقافي"
+        ],
+        "conventionality_values":[
+            5,
+            3,
+            4
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"D_26",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":26,
+        "max_end":47,
+        "texts":[
+            "رأى غررا",
+            "رأى غررا",
+            "رأى غررا لها حسن وماء",
+            "غررا لها حسن وماء"
+        ],
+        "conventionality_values":[
+            2,
+            1,
+            1,
+            2
+        ],
+        "mean_conventionality":1.5
+    }
+
+    {
+        "sentence_id":"D_27",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":31,
+        "texts":[
+            "الوظيفة الرئيسية لثلاثية الرؤوس",
+            "لثلاثية الرؤوس"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_28",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":43,
+        "max_end":55,
+        "texts":[
+            "مكانة مرموقة",
+            "مكانة مرموقة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_29",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":0,
+        "max_end":47,
+        "texts":[
+            "صار داء الهوى لقلبي عاده فلهذا جفاه من كان عاده",
+            "داء الهوى",
+            "داء الهوى",
+            "من كان عاده"
+        ],
+        "conventionality_values":[
+            1,
+            2,
+            5,
+            5
+        ],
+        "mean_conventionality":3.25
+    }
+
+    {
+        "sentence_id":"D_3",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":34,
+        "max_end":46,
+        "texts":[
+            "سرقت الأضواء",
+            "سرقت الأضواء"
+        ],
+        "conventionality_values":[
+            5,
+            4
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"D_3",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":34,
+        "max_end":46,
+        "texts":[
+            "سرقت الأضواء",
+            "سرقت الأضواء"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"D_31",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":7,
+        "max_end":24,
+        "texts":[
+            "تصديت إلى الكتابة",
+            "تصديت إلى الكتابة",
+            "تصديت إلى الكتابة"
+        ],
+        "conventionality_values":[
+            5,
+            3,
+            5
+        ],
+        "mean_conventionality":4.3333333333
+    }
+
+    {
+        "sentence_id":"D_31",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":79,
+        "max_end":94,
+        "texts":[
+            "وضعت في اعتباري",
+            "وضعت في اعتباري"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"D_32",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":98,
+        "max_end":112,
+        "texts":[
+            "الحالة المرضية",
+            "الحالة المرضية"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_32",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":78,
+        "max_end":91,
+        "texts":[
+            "الحالة الصحية",
+            "الحالة الصحية"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_33",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":3,
+        "min_begin":0,
+        "max_end":13,
+        "texts":[
+            "يجب الاستراحة",
+            "يجب الاستراحة",
+            "الاستراحة"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_33",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":14,
+        "max_end":29,
+        "texts":[
+            "كل ساعتين قيادة",
+            "قيادة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_38",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":6,
+        "max_end":20,
+        "texts":[
+            "مسيرته الكروية",
+            "مسيرته الكروية"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_39",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":4,
+        "max_end":19,
+        "texts":[
+            "أبعد عن الحقيقة",
+            "أبعد عن الحقيقة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_43",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":34,
+        "texts":[
+            "وكان يعجبه أن تكون قبلته قبل البيت",
+            "قبلته قبل البيت"
+        ],
+        "conventionality_values":[
+            2,
+            5
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"D_44",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":14,
+        "max_end":48,
+        "texts":[
+            "يأخذ قبسا لم تستول النار على جميعه",
+            "لم تستول النار على جميعه",
+            "تستول النار",
+            "تستول النار على جميعه"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            4,
+            2
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"D_45",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":83,
+        "max_end":98,
+        "texts":[
+            "في ظل هذه النظم",
+            "في ظل هذه النظم",
+            "في ظل هذه النظم"
+        ],
+        "conventionality_values":[
+            5,
+            4,
+            5
+        ],
+        "mean_conventionality":4.6666666667
+    }
+
+    {
+        "sentence_id":"D_45",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":152,
+        "max_end":166,
+        "texts":[
+            "الحياة الفكرية",
+            "الحياة الفكرية"
+        ],
+        "conventionality_values":[
+            3,
+            5
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"D_45",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":23,
+        "max_end":82,
+        "texts":[
+            "الربط بين النظم الاقتصادية وبين الجوانب الفكرية",
+            "الربط بين النظم الاقتصادية وبين الجوانب الفكرية لحياة الناس",
+            "الجوانب الفكرية",
+            "الجوانب الفكرية"
+        ],
+        "conventionality_values":[
+            5,
+            4,
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"D_47",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":20,
+        "max_end":40,
+        "texts":[
+            "الصورة الموسعة للعدد",
+            "الصورة الموسعة للعدد"
+        ],
+        "conventionality_values":[
+            3,
+            5
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"D_48",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":128,
+        "max_end":144,
+        "texts":[
+            "والوسيط",
+            "والوسيط والمنوال",
+            "والمنوال"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_48",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":27,
+        "max_end":47,
+        "texts":[
+            "المتوسط والوسيط نفسه",
+            "والوسيط"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_48",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":54,
+        "max_end":75,
+        "texts":[
+            "المتوسط والمنوال",
+            "المتوسط والمنوال نفسه",
+            "والمنوال"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_48",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":82,
+        "max_end":113,
+        "texts":[
+            "المتوسط والانحراف المعياري نفسه",
+            "والانحراف المعياري"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_8",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":22,
+        "max_end":37,
+        "texts":[
+            "للأوراق المالية",
+            "للأوراق المالية"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"D_9",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":8,
+        "max_end":21,
+        "texts":[
+            "تسلسل الأحداث",
+            "تسلسل الأحداث",
+            "الأحداث"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_10",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":38,
+        "texts":[
+            "ودخل الحلو , بعظمة ملك يلج قبوا للنبيذ",
+            "قبوا للنبيذ"
+        ],
+        "conventionality_values":[
+            3,
+            4
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"E_10",
+        "label":"tashbih",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":38,
+        "texts":[
+            "ودخل الحلو , بعظمة ملك",
+            "ودخل الحلو , بعظمة ملك يلج قبوا للنبيذ"
+        ],
+        "conventionality_values":[
+            2,
+            2
+        ],
+        "mean_conventionality":2.0
+    }
+
+    {
+        "sentence_id":"E_12",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":55,
+        "max_end":78,
+        "texts":[
+            "كان شيئا يحتك به كل يوم",
+            "كان شيئا يحتك به كل يوم",
+            "شيئا يحتك به"
+        ],
+        "conventionality_values":[
+            5,
+            3,
+            5
+        ],
+        "mean_conventionality":4.3333333333
+    }
+
+    {
+        "sentence_id":"E_12",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":81,
+        "max_end":95,
+        "texts":[
+            "تكتحل به عيناه",
+            "تكتحل به عيناه",
+            "تكتحل به عيناه"
+        ],
+        "conventionality_values":[
+            2,
+            4,
+            3
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"E_12",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":96,
+        "max_end":114,
+        "texts":[
+            "ويستنشقه مع الهواء",
+            "ويستنشقه مع الهواء",
+            "ويستنشقه مع الهواء"
+        ],
+        "conventionality_values":[
+            2,
+            4,
+            3
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"E_15",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":37,
+        "max_end":93,
+        "texts":[
+            "يعتقد أنه اتبع النموذج المعماري الكنعاني السامي التقليدي",
+            "اتبع النموذج المعماري"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_16",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":34,
+        "max_end":86,
+        "texts":[
+            "هيمنة الأفكار التي أنتجها الغرب حول الحرية والمساواة",
+            "الأفكار التي أنتجها الغرب"
+        ],
+        "conventionality_values":[
+            5,
+            4
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"E_16",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":89,
+        "max_end":141,
+        "texts":[
+            "ومحاولة إسقاطها على مجتمعات",
+            "ومحاولة إسقاطها على مجتمعات ذات خصوصية ثقافية متميزة",
+            "إسقاطها على مجتمعات"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            4
+        ],
+        "mean_conventionality":4.6666666667
+    }
+
+    {
+        "sentence_id":"E_19",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":18,
+        "max_end":59,
+        "texts":[
+            "دماؤها ملتصقة بيدي \" مودي \"",
+            "دماؤها ملتصقة بيدي \" مودي \" وباقية عليهما"
+        ],
+        "conventionality_values":[
+            3,
+            2
+        ],
+        "mean_conventionality":2.5
+    }
+
+    {
+        "sentence_id":"E_19",
+        "label":"tashbih",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":18,
+        "max_end":93,
+        "texts":[
+            "دماؤها ملتصقة بيدي \" مودي \" وباقية عليهما كالدم الذي أطار بعقل الليدي ماكبث",
+            "وباقية عليهما كالدم الذي",
+            "كالدم الذي أطار بعقل الليدي ماكبث"
+        ],
+        "conventionality_values":[
+            5,
+            3,
+            2
+        ],
+        "mean_conventionality":3.3333333333
+    }
+
+    {
+        "sentence_id":"E_19",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":60,
+        "max_end":93,
+        "texts":[
+            "كالدم الذي أطار بعقل الليدي ماكبث",
+            "الذي أطار بعقل الليدي ماكبث",
+            "أطار بعقل"
+        ],
+        "conventionality_values":[
+            4,
+            3,
+            5
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"E_20",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":79,
+        "max_end":92,
+        "texts":[
+            "مدينة الملاهي",
+            "مدينة الملاهي"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_21",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":19,
+        "texts":[
+            "الموجات المغناطيسية",
+            "الموجات المغناطيسية"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"E_21",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":20,
+        "max_end":42,
+        "texts":[
+            "هي أمواج كهرومغناطيسية",
+            "أمواج كهرومغناطيسية"
+        ],
+        "conventionality_values":[
+            5,
+            4
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"E_23",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":36,
+        "texts":[
+            "إنها مجرد غلاف رقيق يخفي هذه الحضارة",
+            "غلاف رقيق يخفي هذه الحضارة"
+        ],
+        "conventionality_values":[
+            3,
+            3
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"E_27",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":124,
+        "max_end":135,
+        "texts":[
+            "مدير الشبكة",
+            "مدير الشبكة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_34",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":50,
+        "max_end":99,
+        "texts":[
+            "تقويض الدعائم الأساسية للاقتصاد",
+            "تقويض الدعائم الأساسية للاقتصاد ومن بينها السياحة",
+            "الدعائم الأساسية"
+        ],
+        "conventionality_values":[
+            4,
+            5,
+            5
+        ],
+        "mean_conventionality":4.6666666667
+    }
+
+    {
+        "sentence_id":"E_35",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":5,
+        "min_begin":13,
+        "max_end":34,
+        "texts":[
+            "وأنت فكري",
+            "وأنت فكري",
+            "وأنت فكري الذي أوجعني",
+            "وأنت فكري الذي أوجعني",
+            "وأنت فكري الذي أوجعني"
+        ],
+        "conventionality_values":[
+            2,
+            3,
+            2,
+            2,
+            5
+        ],
+        "mean_conventionality":2.8
+    }
+
+    {
+        "sentence_id":"E_35",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":0,
+        "max_end":10,
+        "texts":[
+            "فالفكر وجع",
+            "فالفكر وجع",
+            "فالفكر وجع"
+        ],
+        "conventionality_values":[
+            2,
+            3,
+            4
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"E_36",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":10,
+        "max_end":46,
+        "texts":[
+            "شعور مستتر في الأعماق يختلج في النفس",
+            "يختلج في النفس"
+        ],
+        "conventionality_values":[
+            4,
+            3
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"E_36",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":49,
+        "max_end":66,
+        "texts":[
+            "وحينما ينكشه عارض",
+            "وحينما ينكشه عارض"
+        ],
+        "conventionality_values":[
+            4,
+            4
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"E_37",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":33,
+        "max_end":44,
+        "texts":[
+            "موسم حساسية",
+            "موسم حساسية"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_40",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":54,
+        "max_end":68,
+        "texts":[
+            "من وسط إلى أخر",
+            "من وسط إلى أخر"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_42",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":34,
+        "max_end":46,
+        "texts":[
+            "ويناقش العمل",
+            "ويناقش العمل",
+            "ويناقش العمل"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_42",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":4,
+        "min_begin":0,
+        "max_end":19,
+        "texts":[
+            "وتدور أحداث المسلسل",
+            "وتدور أحداث المسلسل",
+            "وتدور أحداث المسلسل",
+            "المسلسل"
+        ],
+        "conventionality_values":[
+            5,
+            5,
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_43",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":68,
+        "max_end":89,
+        "texts":[
+            "كانت أحوال مصر تدعوني",
+            "أحوال مصر"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"E_44",
+        "label":"tashbih",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":21,
+        "max_end":39,
+        "texts":[
+            "جاءت مثل فلق الصبح",
+            "جاءت مثل فلق الصبح",
+            "مثل فلق الصبح"
+        ],
+        "conventionality_values":[
+            2,
+            2,
+            3
+        ],
+        "mean_conventionality":2.3333333333
+    }
+
+    {
+        "sentence_id":"E_46",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":138,
+        "max_end":169,
+        "texts":[
+            "المغربي ابن الواجهتين البحريتين",
+            "ابن الواجهتين البحريتين"
+        ],
+        "conventionality_values":[
+            4,
+            4
+        ],
+        "mean_conventionality":4.0
+    }
+
+    {
+        "sentence_id":"E_49",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":0,
+        "max_end":21,
+        "texts":[
+            "الباب الثالث والعشرون",
+            "الباب الثالث والعشرون"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"E_9",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":90,
+        "max_end":98,
+        "texts":[
+            "يد بيضاء",
+            "يد بيضاء"
+        ],
+        "conventionality_values":[
+            3,
+            3
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"F_1",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":116,
+        "max_end":135,
+        "texts":[
+            "حركة معمارية معاصرة",
+            "حركة معمارية معاصرة"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
+    {
+        "sentence_id":"F_11",
+        "label":"kinaya",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":59,
+        "max_end":97,
+        "texts":[
+            "والمراهنة على نجمه الجديد \" دل بييرو \"",
+            "والمراهنة على نجمه الجديد \" دل بييرو \""
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"F_15",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":93,
+        "max_end":112,
+        "texts":[
+            "فمن لم يستطع فبقلبه",
+            "فبقلبه"
+        ],
+        "conventionality_values":[
+            4,
+            5
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"F_17",
+        "label":"tashbih",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":4,
+        "max_end":27,
+        "texts":[
+            "لم يكن كالرمح",
+            "لم يكن كالرمح يعدل صدره",
+            "كالرمح"
+        ],
+        "conventionality_values":[
+            4,
+            1,
+            3
+        ],
+        "mean_conventionality":2.6666666667
+    }
+
+    {
+        "sentence_id":"F_19",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":10,
+        "max_end":29,
+        "texts":[
+            "رقعة",
+            "رقعة الملك الإسلامي"
+        ],
+        "conventionality_values":[
+            3,
+            4
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"F_2",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":26,
+        "max_end":50,
+        "texts":[
+            "حتى يوافيك بدرا في مجلده",
+            "حتى يوافيك بدرا في مجلده",
+            "بدرا"
+        ],
+        "conventionality_values":[
+            1,
+            5,
+            2
+        ],
+        "mean_conventionality":2.6666666667
+    }
+
+    {
+        "sentence_id":"F_32",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":5,
+        "min_begin":77,
+        "max_end":142,
+        "texts":[
+            "في ضوء الزيادة",
+            "في ضوء الزيادة التي شهدتها ايرادات غالبية مكونات الصادرات الخدمية",
+            "ضوء",
+            "الزيادة التي شهدتها ايرادات غالبية مكونات الصادرات الخدمية",
+            "شهدتها"
+        ],
+        "conventionality_values":[
+            4,
+            5,
+            2,
+            3,
+            2
+        ],
+        "mean_conventionality":3.2
+    }
+
+    {
+        "sentence_id":"F_37",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":26,
+        "max_end":60,
+        "texts":[
+            "شعر المتكلم الذي وقف على جانب رأسه",
+            "وقف"
+        ],
+        "conventionality_values":[
+            2,
+            3
+        ],
+        "mean_conventionality":2.5
+    }
+
+    {
+        "sentence_id":"F_37",
+        "label":"tashbih",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":26,
+        "max_end":69,
+        "texts":[
+            "شعر المتكلم الذي وقف على جانب رأسه كالأشجار",
+            "شعر المتكلم الذي وقف على جانب رأسه كالأشجار",
+            "كالأشجار"
+        ],
+        "conventionality_values":[
+            2,
+            0,
+            2
+        ],
+        "mean_conventionality":1.3333333333
+    }
+
+    {
+        "sentence_id":"F_41",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":9,
+        "max_end":50,
+        "texts":[
+            "نظر إلى حي بن يقظان بعين التعظيم والتوقير",
+            "بعين التعظيم والتوقير"
+        ],
+        "conventionality_values":[
+            5,
+            4
+        ],
+        "mean_conventionality":4.5
+    }
+
+    {
+        "sentence_id":"F_44",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":21,
+        "max_end":40,
+        "texts":[
+            "تم اصطيادي لأول مرة",
+            "اصطيادي"
+        ],
+        "conventionality_values":[
+            2,
+            2
+        ],
+        "mean_conventionality":2.0
+    }
+
+    {
+        "sentence_id":"F_47",
+        "label":"kinaya",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":12,
+        "max_end":38,
+        "texts":[
+            "لا يعرف المداورة والالتواء",
+            "المداورة والالتواء",
+            "والالتواء"
+        ],
+        "conventionality_values":[
+            5,
+            4,
+            2
+        ],
+        "mean_conventionality":3.6666666667
+    }
+
+    {
+        "sentence_id":"F_49",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A2",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":109,
+        "max_end":148,
+        "texts":[
+            "فأبواب",
+            "فأبواب الله مفتوحة لكل الناس على الدوام"
+        ],
+        "conventionality_values":[
+            2,
+            5
+        ],
+        "mean_conventionality":3.5
+    }
+
+    {
+        "sentence_id":"F_7",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A2"
+        ],
+        "n_spans":2,
+        "min_begin":6,
+        "max_end":20,
+        "texts":[
+            "وعلى نطاق أوسع",
+            "نطاق"
+        ],
+        "conventionality_values":[
+            4,
+            2
+        ],
+        "mean_conventionality":3.0
+    }
+
+    {
+        "sentence_id":"F_8",
+        "label":"istiara",
+        "n_annotators":3,
+        "annotators":[
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "n_spans":3,
+        "min_begin":26,
+        "max_end":69,
+        "texts":[
+            "آمنوا بالذي أنزل على الذين آمنوا وجه النهار",
+            "وجه",
+            "وجه النهار"
+        ],
+        "conventionality_values":[
+            5,
+            1,
+            4
+        ],
+        "mean_conventionality":3.3333333333
+    }
+
+    {
+        "sentence_id":"F_8",
+        "label":"istiara",
+        "n_annotators":2,
+        "annotators":[
+            "A1",
+            "A3"
+        ],
+        "n_spans":2,
+        "min_begin":6,
+        "max_end":25,
+        "texts":[
+            "طائفة من أهل الكتاب",
+            "أهل الكتاب"
+        ],
+        "conventionality_values":[
+            5,
+            5
+        ],
+        "mean_conventionality":5.0
+    }
+
